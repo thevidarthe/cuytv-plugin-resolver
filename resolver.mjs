@@ -5,7 +5,10 @@ const formats = {
     ".webm": "video/webm",
     ".mp3": "audio/mpeg",
     ".m4a": "audio/mp4",
-    ".ogg": "audio/ogg"
+    ".ogg": "audio/ogg",
+    ".aac": "audio/aac",
+    ".wav": "audio/wav",
+    ".flac": "audio/flac"
 };
 
 export const doors = {
