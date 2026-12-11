@@ -1,7 +1,7 @@
 {
   "id": "cuytv-plugin-resolver",
   "name": "Resolver de reproductores",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "apiVersion": 35,
   "entry": "resolver.mjs",
   "doors": [
