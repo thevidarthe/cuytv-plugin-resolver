@@ -1,10 +1,11 @@
 {
   "id": "cuytv-plugin-resolver",
-  "name": "Enlaces directos",
-  "version": "0.1.1",
+  "name": "Resolver de reproductores",
+  "version": "0.2.0",
   "apiVersion": 35,
   "entry": "resolver.mjs",
   "doors": [
-    "playback.resolve"
+    "playback.resolve",
+    "resolver.resolve"
   ]
 }
